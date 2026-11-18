@@ -1,11 +1,21 @@
 # Boyhood Projects
 
-A home for public experiments and personal projects by [Boyhood-D](https://github.com/Boyhood-D).
+Personal projects by [Boyhood](https://github.com/Boyhood-D), focused on aviation, space, and clear interfaces.
 
-## Airview
+## Project directory
 
-[Airview](https://github.com/Boyhood-D/Boyhood-Project-Airview) is a free portable Windows application for aircraft observation and satellite exploration.
+| Project | Description | Platform | Links |
+| --- | --- | --- | --- |
+| **[Airview](https://github.com/Boyhood-D/Boyhood-Project-Airview)** | Aircraft observation on detailed maps and calculated satellite positions on a separate globe. | Windows 10/11 x64 · Portable | [Download](https://github.com/Boyhood-D/Boyhood-Project-Airview/releases/latest) · [Guide](https://github.com/Boyhood-D/Boyhood-Project-Airview/blob/main/docs/USER_GUIDE.md) |
 
-[Download the latest release](https://github.com/Boyhood-D/Boyhood-Project-Airview/releases/latest) · [Read the guide](https://github.com/Boyhood-D/Boyhood-Project-Airview/blob/main/docs/USER_GUIDE.md)
+## Find what you need
 
-Project source, documentation, issue tracking and releases live in the dedicated Airview repository.
+- **Use Airview:** download the latest Windows ZIP, extract it, and open `Airview.exe`.
+- **Explore the implementation:** visit the [Airview source repository](https://github.com/Boyhood-D/Boyhood-Project-Airview).
+- **Follow updates:** read the [release notes](https://github.com/Boyhood-D/Boyhood-Project-Airview/blob/main/CHANGELOG.md).
+- **Report a problem:** use [Airview issues](https://github.com/Boyhood-D/Boyhood-Project-Airview/issues) and include steps to reproduce it.
+- **Contribute:** read the [contribution guide](https://github.com/Boyhood-D/Boyhood-Project-Airview/blob/main/CONTRIBUTING.md).
+
+This repository is the project index. Application source code, documentation, releases, and issue tracking belong in each project's dedicated repository.
+
+Airview is free and uses public data with coverage and availability limits. It is intended for personal observation, not operational navigation.
