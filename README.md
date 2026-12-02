@@ -1,5 +1,7 @@
 # Boyhood Projects
 
+<p><a href="https://github.com/Boyhood-D/Airview"><img src="https://raw.githubusercontent.com/Boyhood-D/Airview/main/assets/logo.svg" width="64" alt="Airview logo"></a></p>
+
 Personal projects by [Boyhood](https://github.com/Boyhood-D), focused on aviation, space, and clear interfaces.
 
 ## Project directory
