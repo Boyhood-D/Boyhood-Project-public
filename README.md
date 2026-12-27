@@ -16,11 +16,11 @@
 <p><a href="https://github.com/Boyhood-D/Airview/releases/latest">Download</a> · <a href="https://github.com/Boyhood-D/Airview/blob/main/docs/USER_GUIDE.md">User guide</a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/Boyhood-D/railview-switzerland"><img src="https://raw.githubusercontent.com/Boyhood-D/railview-switzerland/main/docs/readme/banner.png" alt="RailView Switzerland"></a>
-<h3><a href="https://github.com/Boyhood-D/railview-switzerland">RailView Switzerland</a></h3>
+<a href="https://github.com/Boyhood-D/railview"><img src="https://raw.githubusercontent.com/Boyhood-D/railview/main/docs/readme/banner.png" alt="RailView Switzerland"></a>
+<h3><a href="https://github.com/Boyhood-D/railview">RailView Switzerland</a></h3>
 <p>Watch passenger trains move across Switzerland and follow one to its next stops.</p>
 <p><strong>Browser · Works offline · JavaScript</strong></p>
-<p><a href="https://boyhood-d.github.io/railview-switzerland/">Open the map</a> · <a href="https://github.com/Boyhood-D/railview-switzerland/releases/latest">Downloads</a></p>
+<p><a href="https://boyhood-d.github.io/railview/">Open the map</a> · <a href="https://github.com/Boyhood-D/railview/releases/latest">Downloads</a></p>
 </td>
 </tr>
 </table>
@@ -34,9 +34,9 @@
 
 | | Airview | RailView Switzerland |
 | --- | --- | --- |
-| Release notes | [Read](https://github.com/Boyhood-D/Airview/blob/main/CHANGELOG.md) | [Read](https://github.com/Boyhood-D/railview-switzerland/blob/main/CHANGELOG.md) |
-| Report an issue | [Open](https://github.com/Boyhood-D/Airview/issues) | [Open](https://github.com/Boyhood-D/railview-switzerland/issues) |
-| Contribute | [Guide](https://github.com/Boyhood-D/Airview/blob/main/CONTRIBUTING.md) | [Guide](https://github.com/Boyhood-D/railview-switzerland/blob/main/CONTRIBUTING.md) |
+| Release notes | [Read](https://github.com/Boyhood-D/Airview/blob/main/CHANGELOG.md) | [Read](https://github.com/Boyhood-D/railview/blob/main/CHANGELOG.md) |
+| Report an issue | [Open](https://github.com/Boyhood-D/Airview/issues) | [Open](https://github.com/Boyhood-D/railview/issues) |
+| Contribute | [Guide](https://github.com/Boyhood-D/Airview/blob/main/CONTRIBUTING.md) | [Guide](https://github.com/Boyhood-D/railview/blob/main/CONTRIBUTING.md) |
 
 ## Good to know
 
@@ -44,4 +44,4 @@ These projects rely on public data, so coverage varies and some positions are es
 
 ---
 
-<p align="center"><sub>Made by <a href="https://github.com/Boyhood-D"><strong>Boyhood</strong></a> · Passionate about technology and new solutions<br><a href="https://github.com/Boyhood-D/Airview">Airview</a> · <a href="https://github.com/Boyhood-D/railview-switzerland">RailView Switzerland</a> · <a href="https://github.com/Boyhood-D/Boyhood-Project-public">All projects</a></sub></p>
+<p align="center"><sub>Made by <a href="https://github.com/Boyhood-D"><strong>Boyhood</strong></a> · Passionate about technology and new solutions<br><a href="https://github.com/Boyhood-D/Airview">Airview</a> · <a href="https://github.com/Boyhood-D/railview">RailView Switzerland</a> · <a href="https://github.com/Boyhood-D/Boyhood-Project-public">All projects</a></sub></p>
