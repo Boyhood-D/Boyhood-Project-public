@@ -10,7 +10,7 @@
 
 ### [RailView Switzerland](https://github.com/Boyhood-D/railview)
 
-A live map of the passenger trains in Switzerland. Follow a train along its tracks, see delays and platform changes, plan a journey, and check the coaches and expected crowding of SBB trains. It runs in the browser on phones, tablets and computers, with nothing to install.
+A live map of the passenger trains in Switzerland. See the next train at your station, follow it along its tracks with its delays and platform changes, plan a journey, and check the coaches and expected crowding of SBB trains. It runs in the browser on phones, tablets and computers, with nothing to install.
 
 **[Open the map](https://boyhood-d.github.io/railview/)** · [Release notes](https://github.com/Boyhood-D/railview/blob/main/CHANGELOG.md) · [Downloads](https://github.com/Boyhood-D/railview/releases/latest)
 
